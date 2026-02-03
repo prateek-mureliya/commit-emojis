@@ -3,7 +3,7 @@
 ## Which Emoji to Use?
 Commit Type | Emoji
 ----------  | -----
-Improve structure / format of the code. | :art:
+`:art:` | Improve structure / format of the code. | :art:
 Improve performance. | :zap:
 Remove code or files. | :fire:
 Fix a bug. | :bug:
