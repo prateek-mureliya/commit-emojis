@@ -1,8 +1,8 @@
 # commit-message-emoji
 
 ## Which Emoji to Use?
-Commit Type | Emoji
-----------  | -----
+Emoji Text | Commit Type | Emoji
+---------- | ----------  | -----
 `:art:` | Improve structure / format of the code. | :art:
 `:zap:` | Improve performance. | :zap:
 `:fire:` | Remove code or files. | :fire:
